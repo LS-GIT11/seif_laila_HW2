@@ -3,7 +3,7 @@ export class Counter {
         this.count = initialValue;
         this.selector = selector;
         this.mount();
-    }
+    } 
 
     mount() {
         const container = document.querySelector(this.selector);
